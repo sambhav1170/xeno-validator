@@ -1021,3 +1021,59 @@ select:focus {
     grid-template-columns: 1fr;
   }
 }
+
+/* MOBILE LAYOUT FIX */
+
+@media (max-width: 768px) {
+
+  .app-container {
+    flex-direction: column;
+  }
+
+  .app-sidebar {
+    width: 100%;
+    padding: 1rem;
+  }
+
+  .scroll-container {
+    padding: 1rem;
+  }
+
+  .dropzone-card {
+    min-height: auto;
+    padding: 1.5rem;
+  }
+
+  .dropzone-content {
+    width: 100%;
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .sample-loader-card,
+  .file-info-banner,
+  .download-actions-grid,
+  .analytics-grid,
+  .stats-kpi-grid {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .btn {
+    width: 100%;
+  }
+
+  h1,
+  .page-title {
+    font-size: 2rem;
+    line-height: 1.2;
+  }
+
+  .page-description {
+    font-size: 0.95rem;
+  }
+
+  .glass-panel {
+    padding: 1rem;
+  }
+}
